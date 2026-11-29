@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-28",
+ "fetchedAt": "2026-11-29",
  "packages": [
   {
    "name": "bench-my-llm",
@@ -777,9 +777,9 @@
     "0.1.1": "2026-03-26"
    },
    "recent": {
-    "last_day": 15,
-    "last_month": 146,
-    "last_week": 57
+    "last_day": 17,
+    "last_month": 162,
+    "last_week": 74
    },
    "dailyDownloads": [
     [
@@ -1381,6 +1381,10 @@
     [
      "2026-11-27",
      15
+    ],
+    [
+     "2026-11-28",
+     17
     ]
    ],
    "tests": 558
