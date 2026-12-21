@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-20",
+ "fetchedAt": "2026-12-21",
  "packages": [
   {
    "name": "bench-my-llm",
@@ -861,8 +861,8 @@
     "0.1.1": "2026-03-26"
    },
    "recent": {
-    "last_day": 5,
-    "last_month": 194,
+    "last_day": 0,
+    "last_month": 188,
     "last_week": 30
    },
    "dailyDownloads": [
@@ -2787,9 +2787,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 2,
-    "last_month": 158,
-    "last_week": 31
+    "last_day": 5,
+    "last_month": 149,
+    "last_week": 36
    },
    "dailyDownloads": [
     [
@@ -3403,6 +3403,10 @@
     [
      "2026-12-19",
      2
+    ],
+    [
+     "2026-12-20",
+     5
     ]
    ],
    "tests": 535
@@ -3426,8 +3430,8 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 1,
-    "last_month": 142,
+    "last_day": 0,
+    "last_month": 134,
     "last_week": 16
    },
    "dailyDownloads": [
