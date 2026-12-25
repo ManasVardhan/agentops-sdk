@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24",
+ "fetchedAt": "2026-12-25",
  "packages": [
   {
    "name": "bench-my-llm",
@@ -25,8 +25,8 @@
    },
    "recent": {
     "last_day": 6,
-    "last_month": 256,
-    "last_week": 47
+    "last_month": 218,
+    "last_week": 50
    },
    "dailyDownloads": [
     [
@@ -852,6 +852,10 @@
     [
      "2026-12-23",
      6
+    ],
+    [
+     "2026-12-24",
+     6
     ]
    ],
    "tests": 493
@@ -877,8 +881,8 @@
     "0.1.1": "2026-03-26"
    },
    "recent": {
-    "last_day": 4,
-    "last_month": 208,
+    "last_day": 1,
+    "last_month": 177,
     "last_week": 42
    },
    "dailyDownloads": [
@@ -1573,6 +1577,10 @@
     [
      "2026-12-23",
      4
+    ],
+    [
+     "2026-12-24",
+     1
     ]
    ],
    "tests": 558
@@ -1599,9 +1607,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 3,
-    "last_month": 76,
-    "last_week": 19
+    "last_day": 0,
+    "last_month": 75,
+    "last_week": 17
    },
    "dailyDownloads": [
     [
@@ -2131,8 +2139,8 @@
    },
    "recent": {
     "last_day": 4,
-    "last_month": 124,
-    "last_week": 31
+    "last_month": 120,
+    "last_week": 32
    },
    "dailyDownloads": [
     [
@@ -2822,6 +2830,10 @@
     [
      "2026-12-23",
      4
+    ],
+    [
+     "2026-12-24",
+     4
     ]
    ],
    "tests": 583
@@ -2847,8 +2859,8 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 6,
-    "last_month": 155,
+    "last_day": 3,
+    "last_month": 135,
     "last_week": 34
    },
    "dailyDownloads": [
@@ -3479,6 +3491,10 @@
     [
      "2026-12-23",
      6
+    ],
+    [
+     "2026-12-24",
+     3
     ]
    ],
    "tests": 535
@@ -3502,9 +3518,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 2,
-    "last_month": 143,
-    "last_week": 26
+    "last_day": 0,
+    "last_month": 114,
+    "last_week": 25
    },
    "dailyDownloads": [
     [
@@ -4199,7 +4215,7 @@
    },
    "recent": {
     "last_day": 4,
-    "last_month": 144,
+    "last_month": 135,
     "last_week": 35
    },
    "dailyDownloads": [
@@ -4845,6 +4861,10 @@
     ],
     [
      "2026-12-23",
+     4
+    ],
+    [
+     "2026-12-24",
      4
     ]
    ],
