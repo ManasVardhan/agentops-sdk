@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30",
+ "fetchedAt": "2026-12-31",
  "packages": [
   {
    "name": "bench-my-llm",
@@ -24,9 +24,9 @@
     "0.5.0": "2026-09-08"
    },
    "recent": {
-    "last_day": 13,
-    "last_month": 260,
-    "last_week": 74
+    "last_day": 9,
+    "last_month": 268,
+    "last_week": 77
    },
    "dailyDownloads": [
     [
@@ -876,6 +876,10 @@
     [
      "2026-12-29",
      13
+    ],
+    [
+     "2026-12-30",
+     9
     ]
    ],
    "tests": 493
@@ -901,9 +905,9 @@
     "0.1.1": "2026-03-26"
    },
    "recent": {
-    "last_day": 9,
-    "last_month": 171,
-    "last_week": 34
+    "last_day": 8,
+    "last_month": 179,
+    "last_week": 38
    },
    "dailyDownloads": [
     [
@@ -1621,6 +1625,10 @@
     [
      "2026-12-29",
      9
+    ],
+    [
+     "2026-12-30",
+     8
     ]
    ],
    "tests": 558
@@ -1647,9 +1655,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 3,
-    "last_month": 79,
-    "last_week": 19
+    "last_day": 4,
+    "last_month": 83,
+    "last_week": 20
    },
    "dailyDownloads": [
     [
@@ -2175,6 +2183,10 @@
     [
      "2026-12-29",
      3
+    ],
+    [
+     "2026-12-30",
+     4
     ]
    ],
    "tests": 474
@@ -2198,9 +2210,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 13,
-    "last_month": 151,
-    "last_week": 51
+    "last_day": 9,
+    "last_month": 159,
+    "last_week": 56
    },
    "dailyDownloads": [
     [
@@ -2914,6 +2926,10 @@
     [
      "2026-12-29",
      13
+    ],
+    [
+     "2026-12-30",
+     9
     ]
    ],
    "tests": 583
@@ -2939,9 +2955,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 11,
-    "last_month": 161,
-    "last_week": 48
+    "last_day": 9,
+    "last_month": 169,
+    "last_week": 51
    },
    "dailyDownloads": [
     [
@@ -3595,6 +3611,10 @@
     [
      "2026-12-29",
      11
+    ],
+    [
+     "2026-12-30",
+     9
     ]
    ],
    "tests": 535
@@ -3620,7 +3640,7 @@
    "recent": {
     "last_day": 4,
     "last_month": 103,
-    "last_week": 21
+    "last_week": 23
    },
    "dailyDownloads": [
     [
@@ -4310,6 +4330,10 @@
     [
      "2026-12-29",
      4
+    ],
+    [
+     "2026-12-30",
+     4
     ]
    ],
    "tests": 521
@@ -4334,9 +4358,9 @@
     "0.1.1": "2026-02-17"
    },
    "recent": {
-    "last_day": 13,
-    "last_month": 164,
-    "last_week": 52
+    "last_day": 8,
+    "last_month": 172,
+    "last_week": 56
    },
    "dailyDownloads": [
     [
@@ -5006,6 +5030,10 @@
     [
      "2026-12-29",
      13
+    ],
+    [
+     "2026-12-30",
+     8
     ]
    ],
    "tests": 595
